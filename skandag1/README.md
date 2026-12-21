@@ -6,7 +6,7 @@
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=2DD4BF&center=true&vCenter=true&width=650&lines=MCA+Student+%40+PES+University%2C+Bengaluru;React+%2B+Node+%2B+MongoDB;Real-time+apps+with+Socket.IO;Docker+it.+Deploy+it.+Ship+it." alt="Typing intro">
 </p>
 
-<p align="center"><img src="https://komarev.com/ghpvc/?username=skanda1112&color=0f766e&style=flat-square&label=Profile+Views" alt="Profile views"></p>
+<p align="center"><img src="https://komarev.com/ghpvc/?username=skandag1&color=0f766e&style=flat-square&label=Profile+Views" alt="Profile views"></p>
 
 ---
 
@@ -57,10 +57,10 @@ Connects people with surplus food to people who can use it, through donation req
 
 Where I practise getting code from commit to production:
 
-- [contoso-cicd](https://github.com/skanda1112/contoso-cicd): CI/CD pipeline work
-- [blue-green-demo](https://github.com/skanda1112/blue-green-demo): blue-green deployment
-- [secure-pipeline-demo](https://github.com/skanda1112/secure-pipeline-demo-217): pipeline security
-- [gitflow-secure-demo](https://github.com/skanda1112/gitflow-secure-demo): GitFlow branching
+- [contoso-cicd](https://github.com/skandag1/contoso-cicd): CI/CD pipeline work
+- [blue-green-demo](https://github.com/skandag1/blue-green-demo): blue-green deployment
+- [secure-pipeline-demo](https://github.com/skandag1/secure-pipeline-demo-217): pipeline security
+- [gitflow-secure-demo](https://github.com/skandag1/gitflow-secure-demo): GitFlow branching
 
 ---
 

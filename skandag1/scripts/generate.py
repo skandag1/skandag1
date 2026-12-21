@@ -1,5 +1,5 @@
 import json, os, urllib.request
-USER = "skanda1112"
+USER = "skandag1"
 BG, TXT, ACC = "#04201c", "#e6fffa", "#2dd4bf"
 COLORS = ["#0b322c", "#065f46", "#059669", "#34d399", "#a7f3d0"]
 
