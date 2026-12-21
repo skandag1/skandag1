@@ -12,7 +12,7 @@
 
 ## About me
 
-I'm in the final year of my MCA at PES University, after a BCA from KLE's P C Jabin Science College, Hubli. I like building the whole thing: the screen you click, the API behind it, the database under that, and the container that carries it all to a server.
+I'm in the final year of my MCA at PES University, after a BCA from KLE's P C Jabin Science College, Hubli. I like building the whole thing: the screen you click, the API behind it, the database under that, and the container that carries it all to a server..
 
 > *"Works on my machine" is where the job starts.*
 
