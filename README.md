@@ -16,7 +16,7 @@ I'm a final-year MCA student at PES University who builds products from the data
 
 | | |
 | --- | --- |
-##| 🏆 | Winner, **Exceptions 2026 Hackathon** at RV College of Engineering |
+| 🏆 | Winner, **Exceptions 2026 Hackathon** at RV College of Engineering |
 | 🎯 | Looking for Software Developer roles |
 | 🛠️ | React → Node / FastAPI → Postgres / MongoDB → Docker → Cloud |
 | 🧠 | ML that explains itself: ensembles, walk-forward validation, SHAP |
